@@ -8,11 +8,13 @@ public:
             return 1;
         }
         while(m!=0){
-            mask = (mask<<1)|1;
-            m =m>>1;
+            mask = (mask<<1)|1; //mask ko left shift krke 1 ke saaht or kardo
+            //00101 ka mask ayega 01011
+            m =m>>1; 
+            //011 ka 001; hojayega
 
         }
-    int ans = (~n)&mask;
+    int ans = (~n)&mask; //bitwise not operator hai 
     return ans;
     }
 };
