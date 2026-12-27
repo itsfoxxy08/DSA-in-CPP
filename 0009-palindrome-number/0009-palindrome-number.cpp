@@ -1,27 +1,19 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        long long rev=0;
-        int temp=x;
-        int a;
-        if(x<0)
-        {
-            return false;
+        int og = x;
+        int rev = 0;
+        int digit = 0;
+        while(x!=0){
+            digit = x%10;
+            if(rev> INT_MAX/10 || rev < INT_MIN/10) return 0;
+            rev = rev*10+digit;
+            x = x/10;
         }
-        while(temp!=0)
-        {
-            a=temp%10;
-            rev=rev*10+a;
-            temp/=10;
-        }
-        if(x==rev)
-        {
-            return true;
-        }
-        else
-        {
-            return false;
-        }
-        
+    if(og<0) return false;
+    else if(rev==og && rev>=0){
+        return true;
+    }
+    else return false;
     }
 };
