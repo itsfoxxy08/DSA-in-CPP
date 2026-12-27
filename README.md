@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/itsfoxxy08/DSA-C-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/itsfoxxy08/DSA-C-/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/itsfoxxy08/DSA-C-/tree/master/0231-power-of-two) |
+| [0507-perfect-number](https://github.com/itsfoxxy08/DSA-C-/tree/master/0507-perfect-number) |
 ## Bit Manipulation
 |  |
 | ------- |
