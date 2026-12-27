@@ -8,7 +8,6 @@ public:
             digit = x%10;
             if(rev> INT_MAX/10 || rev < INT_MIN/10) return 0;
             rev = rev*10+digit;
-            
             x = x/10;
         }
     if(og<0) return false;
