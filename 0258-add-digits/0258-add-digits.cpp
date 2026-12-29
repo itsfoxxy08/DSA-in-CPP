@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int addDigits(int num) {
+        int digit, sum = 0;
+        while(num!=0){
+            digit = num%10;
+            sum+=digit;
+            num = num/10;
+        }
+        if((sum/10)!=0){
+            return addDigits(sum);
+        }
+        else return sum;
+    }
+};
