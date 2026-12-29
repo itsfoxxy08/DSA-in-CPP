@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/itsfoxxy08/DSA-C-/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/itsfoxxy08/DSA-C-/tree/master/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/itsfoxxy08/DSA-C-/tree/master/1013-fibonacci-number) |
+| [2383-add-two-integers](https://github.com/itsfoxxy08/DSA-C-/tree/master/2383-add-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
